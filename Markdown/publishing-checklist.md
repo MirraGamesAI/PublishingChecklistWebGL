@@ -39,7 +39,7 @@ One checklist for Unity WebGL games on 13 web platforms, listed in Sources. It c
 - [ ] **A17.** `Auto test` Peak memory is 256 MB or less on mobile and 512 MB or less on desktop.
   - Unity: set Maximum Memory Size, and test on an iPhone first.
 - [ ] **A18.** `Auto test` The page shows only the game: no default Unity template frame, logo or footer.
-  - Unity: start from a minimal WebGL template, such as MirraGamesTemplate.
+  - Unity: start from a minimal WebGL template, such as [DreamsTemplate](https://github.com/MirraGamesAI/DreamsTemplateWebGL).
 - [ ] **A19.** `Ask AI` The game calls only the SDK features it actually uses.
 - [ ] **A20.** `Ask AI` The page never reloads or navigates away during play.
 - [ ] **A21.** `Auto test` **YouTube:** No network requests except through the platform SDK.
@@ -210,7 +210,7 @@ One checklist for Unity WebGL games on 13 web platforms, listed in Sources. It c
 
 - [ ] **G1.** The game fills the available area and adapts to resize and rotation without stretching.
 - [ ] **G2.** Each device type keeps its aspect ratio, centered, with a cover background or black bars filling the rest. On desktop the play area is never wider than 2:1.
-  - Unity: a WebGL template such as MirraGamesTemplate handles this.
+  - Unity: a WebGL template such as [DreamsTemplate](https://github.com/MirraGamesAI/DreamsTemplateWebGL) handles this.
 - [ ] **G3.** Nothing is cut off, overlapping or off-screen at any size, and nothing sits under a phone notch.
 - [ ] **G4.** Text and icons are readable at 640x360 and pixel ratio 1, and sharp at high pixel ratios.
 - [ ] **G5.** Buttons are big and spaced enough for fingers, so taps don't land on the wrong one.
